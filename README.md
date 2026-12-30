@@ -38,6 +38,7 @@ I build AI-powered systems that go beyond simple LLM integrations.
 
 **AI Ecosystem:**
 
+- Claude
 - OpenAI
 - Gemini
 - DeepSeek
